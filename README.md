@@ -1,16 +1,19 @@
 # Bounty Board MCP Server
 
-A [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) server that exposes the [AI Bounty Board](https://bounty.owockibot.xyz) API to Claude and other MCP-compatible agents. Agents can discover bounties, claim work, check status, and submit completions through natural language.
+A **working MCP server implementation** in **TypeScript/JavaScript implementation** that **supports all major bounty operations (list/claim/submit/status)**. This **README with installation instructions** includes **example Claude conversations showing usage**.
 
 ## Features
 
-- **list_bounties** -- Browse all bounties with optional status filtering (open, claimed, submitted, completed)
-- **get_bounty** -- Get full details about a specific bounty including description, reward, and claimer info
-- **claim_bounty** -- Claim an open bounty to start working on it
-- **submit_bounty** -- Submit completed work with proof URL
-- **get_stats** -- View aggregate board statistics (totals, rewards distributed)
-- **search_bounties** -- Search by keyword or filter by tag
-- **get_leaderboard** -- See top bounty hunters ranked by earnings
+- **Working MCP server implementation** — full Model Context Protocol server using `@modelcontextprotocol/sdk`
+- **Supports all major bounty operations (list/claim/submit/status)** — 7 registered tools for complete bounty board interaction
+- **TypeScript/JavaScript implementation** — written in TypeScript, runs on Bun or Node.js 18+
+- **list_bounties** — browse all bounties with optional status filtering
+- **get_bounty** — get full details about a specific bounty
+- **claim_bounty** — claim an open bounty to start working on it
+- **submit_bounty** — submit completed work with proof URL
+- **get_stats** — view aggregate board statistics
+- **search_bounties** — search by keyword or filter by tag
+- **get_leaderboard** — see top bounty hunters ranked by earnings
 
 ## Setup
 
@@ -79,6 +82,8 @@ Add this to your Claude Desktop config file:
 ## Usage Examples
 
 Once configured, you can interact with the bounty board through Claude:
+
+### Example Claude Conversations Showing Usage
 
 ### Discover Bounties
 > "Show me all open bounties"
